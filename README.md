@@ -12,8 +12,8 @@ These figures illustrate large-scale analyses revealing how **self-regulation**,
 
 | Figure | Description | Link |
 |---------|--------------|------|
-| 🔗 **Figure 5 – Topic–Subtopic–Keyword Network** | Visualizes relationships among overarching topics, subtopics, and keywords. Link widths represent **discussion volume**, while subtopic–keyword connections show **term prominence**. The diagram connects academic themes (e.g., “Math,” “Physics”) with social–emotional terms (e.g., “Help,” “Community,” “Lonely”). | [View Figure 5 →](https://laraine08.github.io/-Study-With-Me-videos/sankey_diagram.html) |
-| 💬 **Figure 7 – Keyword Sentiment Distribution** | Displays keyword frequencies across **positive**, **neutral**, and **negative** sentiment categories. Positive terms such as “Peaceful,” “Motivate,” and “Fun” dominate, reflecting the **supportive and motivational** tone of SWM communities. | [View Figure 7 →](https://laraine08.github.io/-Study-With-Me-videos/sentiment_chart.html) |
+| 🔗 **Figure 5 – Topic–Subtopic–Keyword Network** | Visualizes relationships among overarching topics, subtopics, and keywords. Link widths represent **discussion volume**, while subtopic–keyword connections show **term prominence**. | [View Figure 5 →](https://laraine08.github.io/-Study-With-Me-videos/sankey_diagram.html) |
+| 💬 **Figure 7 – Keyword Sentiment Distribution** | Displays keyword frequencies across **positive**, **neutral**, and **negative** sentiment categories. | [View Figure 7 →](https://laraine08.github.io/-Study-With-Me-videos/sentiment_chart.html) |
 
 ---
 
